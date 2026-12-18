@@ -1,0 +1,1 @@
+The portions obtained from the three experiments were averaged using the hard corona.

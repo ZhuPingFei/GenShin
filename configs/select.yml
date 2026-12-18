@@ -1,0 +1,25 @@
+rank: src/selection/select_top_pocket_and_rank.py
+annotate: src/selection/select_ABCDE.py
+filter: src/selection/filter_five_rules.py
+score_column: affinity_pred
+pocket_reduction: max
+rank_within: compound_name
+order: descending
+tie_break: protein_name
+exclude_failure_sentinel: 999.0
+categories:
+  favorable: [A]
+  unfavorable: [B, D]
+  carrier: [C]
+  stability: [E]
+rules:
+  primary_window: 50
+  stability_window: 300
+  min_carrier_in_primary: 1
+  min_stability_in_window: 5
+  favorable_count_at_least_unfavorable: true
+  best_favorable_precedes_best_unfavorable: true
+  tier_divisors: [1, 2, 3, 4, 5]
+  empty_mean_ranks:
+    favorable: 52.0
+    unfavorable: 51.0

@@ -1,0 +1,15 @@
+entrypoint: src/prediction/inference/predict_yibu_final.py
+checkpoint: checkpoints/finetune/finetuned.pt
+readout_mode: 5
+split: "03"
+input_pattern: "info_head{split}.pt"
+output_pattern: "info_final_{split}.csv"
+pocket_radius: 20
+batch_size: 4
+num_workers: 4
+flush_every: 300
+use_amp: false
+scale: 5
+follow_batch: [x, y, compound_pair]
+score_column: affinity_pred
+failure_sentinel: 999.0

@@ -1,0 +1,32 @@
+# Linux x86-64 with CUDA 12.4 wheels. 
+name: genshin-runtime
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.9.23
+  - pip
+  # Keep NumPy on the 1.x ABI for the selected RDKit wheel.
+  - numpy=1.26.4
+  - scipy=1.13.1
+  - pandas=2.3.0
+  - scikit-learn=1.6.1
+  - matplotlib-base=3.9.4
+  - biopython=1.85
+  - pyyaml=6.0.2
+  - requests=2.32.4
+  - tqdm=4.67.1
+  - jupyterlab=4.4.4
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu124
+      - --find-links https://data.pyg.org/whl/torch-2.6.0+cu124.html
+      - torch==2.6.0+cu124
+      - torchvision==0.21.0+cu124
+      - torch-geometric==2.6.1
+      - torch-cluster==1.6.3+pt26cu124
+      - torch-scatter==2.1.2+pt26cu124
+      - torch-sparse==0.6.18+pt26cu124
+      - torch-spline-conv==1.2.2+pt26cu124
+      - rdkit-pypi==2022.9.5
+      - torchdrug==0.2.1
+      - torchmetrics==1.7.3

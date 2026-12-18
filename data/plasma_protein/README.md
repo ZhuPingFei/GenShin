@@ -1,0 +1,1 @@
+Download all plasma proteins listed in `plasma_protein.txt` from UniProt as PDB files. For each protein, obtain the structure in the following order of preference: use an experimental structure whenever possible; if no experimental structure is available, download the AlphaFold (AF) structure; if neither is available, generate a structure with AlphaFold.

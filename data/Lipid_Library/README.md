@@ -1,0 +1,1 @@
+The SDF files for the head, linker, and tail will be made publicly available in the source data on Zenodo upon publication of the article.

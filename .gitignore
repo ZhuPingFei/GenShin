@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+/results/
+/data/PDBbind/general set/*
+!/data/PDBbind/general set/.gitkeep
+/data/PDBbind/index/*
+!/data/PDBbind/index/.gitkeep
+/data/PDBbind/intermediate/
+/data/PDBbind/dataset/*
+!/data/PDBbind/dataset/.gitkeep

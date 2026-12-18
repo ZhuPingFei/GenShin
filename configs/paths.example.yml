@@ -1,0 +1,36 @@
+# Resolve paths from the repository root.
+model: src/model/model.py
+gvp: src/model/gvp
+p2rank: third_party/p2rank_2.3/prank
+checkpoints:
+  pretrain: checkpoints/pretrain/pretrained.pt
+  finetune: checkpoints/finetune/finetuned.pt
+
+pretrain:
+  pdbbind: data/PDBbind
+  train: data/PDBbind/dataset/processed
+  raw: "data/PDBbind/general set"
+  index: data/PDBbind/index
+  splits: data/PDBbind/splits
+  results: results/pretrain
+
+finetune:
+  raw: data/finetune
+  proteins: data/plasma_protein
+  processed: data/finetune/processed
+  test: data/finetune/test_results
+
+prediction:
+  lipid_library: data/Lipid_Library
+  features: data/Liposome_Algorithm_Experimentation_Preparation
+  split_dir: data/Liposome_Algorithm_Experimentation_Preparation/info/split_by_head_allprotein
+  protein_dict: data/Liposome_Algorithm_Experimentation_Preparation/protein_dict_2744/protein_dict.pt
+  compound_dict: data/Liposome_Algorithm_Experimentation_Preparation/compound_dict_34164/compound_dict.pt
+  output: data/selection/output_final
+
+selection:
+  input: data/selection/output_final
+  ranked: data/selection/output_rank
+  protein_types: data/selection/protein_type/protein_ABCDE.csv
+  annotated: data/selection/output_ABCDE
+  results: data/selection/filter_results

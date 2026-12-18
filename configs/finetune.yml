@@ -1,0 +1,24 @@
+data:
+  raw: data/finetune
+  proteins: data/plasma_protein
+  processed: data/finetune/processed
+  p2rank: third_party/p2rank_2.3
+  pocket_radius: 20.0
+  eps: 1.0e-6
+training:
+  pretrained: checkpoints/pretrain/pretrained.pt
+  output: checkpoints/finetune
+  seed: 42
+  epochs: 200
+  lr: 0.0001
+  micro_batch_size: 1
+  min_pos: 128
+  min_neg: 512
+  max_neg_per_pos: 8
+  alpha_start: 1.0
+  alpha_end: 15.0
+  list_weight: 0.2
+  entropy_weight: 0.01
+  patience: 50
+test:
+  output: data/finetune/test_results
